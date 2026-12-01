@@ -52,6 +52,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // which is exactly why they need to be indexable.
     ...courses.flatMap((c) => bilingual(`/kursy/${c.slug}`, 0.8, "monthly", now)),
     ...bilingual("/blog", 0.6, "weekly", now),
+    ...bilingual("/polityka-prywatnosci", 0.2, "yearly", now),
     ...posts,
   ];
 }

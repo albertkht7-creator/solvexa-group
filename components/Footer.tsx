@@ -52,7 +52,12 @@ export default function Footer() {
       </div>
 
       <div className="max-w-6xl mx-auto mt-8 pt-6 border-t border-gray-200 text-center">
-        <p className="text-xs text-gray-600">© {new Date().getFullYear()} SOLVEXA GROUP. {tr.footer.copy}</p>
+        <p className="text-xs text-gray-600">
+          © {new Date().getFullYear()} SOLVEXA GROUP. {tr.footer.copy}{" "}
+          <Link href={lp(lang, "/polityka-prywatnosci")} className="underline underline-offset-2 hover:text-gray-900 transition-colors whitespace-nowrap">
+            {tr.footer.privacy}
+          </Link>
+        </p>
       </div>
     </footer>
   );

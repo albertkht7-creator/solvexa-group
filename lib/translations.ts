@@ -211,10 +211,14 @@ export const t = {
       successBody: "Odezwiemy się w ciągu 24h.",
       successClose: "Zamknij",
       closeLabel: "Zamknij okno",
+      privacyNotice: "Administratorem Twoich danych jest Solvexa Group Albert Kohut. Użyjemy ich, aby odpowiedzieć na zgłoszenie. Szczegóły:",
+      waitlistConsent: "Zapisując się, zgadzasz się na wiadomość o starcie kursu. Zgodę możesz w każdej chwili wycofać.",
+      privacyLink: "Polityka prywatności",
     },
     footer: {
       sub: "Albert Kohut - Szkolenia Sprzedażowe",
       copy: "Wszelkie prawa zastrzeżone.",
+      privacy: "Polityka prywatności",
     },
     about: {
       tag: "O mnie",
@@ -722,10 +726,14 @@ export const t = {
       successBody: "We'll get back to you within 24h.",
       successClose: "Close",
       closeLabel: "Close dialog",
+      privacyNotice: "Solvexa Group Albert Kohut is the controller of your data. We will use it to reply to your enquiry. Details:",
+      waitlistConsent: "By signing up you agree to receive a message when the course launches. You can withdraw your consent at any time.",
+      privacyLink: "Privacy policy",
     },
     footer: {
       sub: "Albert Kohut - Sales Training",
       copy: "All rights reserved.",
+      privacy: "Privacy policy",
     },
     about: {
       tag: "About",

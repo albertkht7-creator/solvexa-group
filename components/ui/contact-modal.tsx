@@ -7,6 +7,7 @@ import { useForm, ValidationError } from "@formspree/react";
 import { useContactModal } from "@/lib/contact-modal-context";
 import { useLang } from "@/lib/language-context";
 import { t } from "@/lib/translations";
+import { lp } from "@/lib/routes";
 
 const inputClass =
   "w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 text-gray-900 placeholder-gray-500 focus-visible:outline-none focus-visible:border-gray-900 focus-visible:ring-2 focus-visible:ring-gray-900/20 transition-colors text-sm";
@@ -147,6 +148,20 @@ export function ContactModal() {
                   >
                     {state.submitting ? tr.submitting : waitlist ? tr.waitlistSubmit : tr.submit}
                   </button>
+
+                  {/* Opens in a new tab so a half-filled form isn't lost. */}
+                  <p className="text-xs text-gray-600 text-center leading-relaxed">
+                    {waitlist && <>{tr.waitlistConsent} </>}
+                    {tr.privacyNotice}{" "}
+                    <a
+                      href={lp(lang, "/polityka-prywatnosci")}
+                      target="_blank"
+                      rel="noopener"
+                      className="underline underline-offset-2 hover:text-gray-900 whitespace-nowrap"
+                    >
+                      {tr.privacyLink}
+                    </a>
+                  </p>
                 </form>
               </>
             )}

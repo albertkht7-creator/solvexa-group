@@ -41,6 +41,7 @@ const staticPaths: Record<string, string> = {
   "/szkolenia-sprzedazowe-b2b": "/en/sales-training-b2b",
   "/rekrutacja-handlowcow": "/en/sales-recruitment",
   "/mentoring-sprzedazowy": "/en/sales-mentoring",
+  "/polityka-prywatnosci": "/en/privacy-policy",
 };
 
 const invert = (m: Record<string, string>) =>
