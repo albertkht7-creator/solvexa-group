@@ -1,7 +1,5 @@
 "use client";
-import { useEffect, useId, useRef, useState, useSyncExternalStore } from "react";
-import { useModalFocus } from "@/lib/use-modal-focus";
-import { createPortal } from "react-dom";
+import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
@@ -13,32 +11,13 @@ import { lp } from "@/lib/routes";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
-  const [albertOpen, setAlbertOpen] = useState(false);
-  const mounted = useSyncExternalStore(() => () => {}, () => true, () => false);
   const { openModal } = useContactModal();
   const { lang, setLang } = useLang();
   const tr = t[lang].nav;
-  const ai = t[lang].albertAi;
-  const closeLabel = t[lang].modal.closeLabel;
-  const albertTitleId = `${useId()}-albert-title`;
-  const albertDialogRef = useRef<HTMLDivElement>(null);
-  useModalFocus(albertOpen, albertDialogRef);
-
-  // AlbertAI isn't ready for visitors yet — its nav item opens a "coming soon"
-  // modal instead of linking to the unfinished app.
-  const openAlbert = () => { setIsOpen(false); setAlbertOpen(true); };
-
-  useEffect(() => {
-    if (!albertOpen) return;
-    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") setAlbertOpen(false); };
-    document.addEventListener("keydown", onKey);
-    document.body.style.overflow = "hidden";
-    return () => { document.removeEventListener("keydown", onKey); document.body.style.overflow = ""; };
-  }, [albertOpen]);
 
   const links = [
     { label: tr.about,    href: lp(lang, "/#o-mnie") },
-    { label: "AlbertAI", href: "#", comingSoon: true },
+    { label: "AlbertAI", href: "https://albert-ai-pi.vercel.app", external: true },
     { label: "WiseHunt", href: "https://wisehunt.vercel.app", external: true },
     { label: tr.speaking, href: lp(lang, "/#wystapienia") },
     { label: tr.services, href: lp(lang, "/#uslugi") },
@@ -73,18 +52,7 @@ export default function Navbar() {
 
         <nav className="hidden min-[1280px]:flex items-center gap-6">
           {links.map((l) =>
-            l.comingSoon ? (
-              <button
-                key={l.label}
-                onClick={openAlbert}
-                className="text-sm text-gray-700 hover:text-gray-900 transition-colors cursor-pointer inline-flex items-center gap-1.5 whitespace-nowrap"
-              >
-                {l.label}
-                <span className="text-[9px] font-semibold uppercase tracking-wide text-[#7A5C00] bg-[#7A5C00]/10 rounded-full px-1.5 py-0.5">
-                  {tr.soon}
-                </span>
-              </button>
-            ) : l.external ? (
+            l.external ? (
               <a
                 key={l.label}
                 href={l.href}
@@ -153,18 +121,7 @@ export default function Navbar() {
           >
             <div className="flex flex-col gap-4 pt-4 pb-2">
               {links.map((l) =>
-                l.comingSoon ? (
-                  <button
-                    key={l.label}
-                    onClick={openAlbert}
-                    className="text-gray-700 hover:text-gray-900 transition-colors text-center inline-flex items-center justify-center gap-1.5"
-                  >
-                    {l.label}
-                    <span className="text-[9px] font-semibold uppercase tracking-wide text-[#7A5C00] bg-[#7A5C00]/10 rounded-full px-1.5 py-0.5">
-                      {tr.soon}
-                    </span>
-                  </button>
-                ) : l.external ? (
+                l.external ? (
                   <a
                     key={l.label}
                     href={l.href}
@@ -203,61 +160,6 @@ export default function Navbar() {
           </motion.div>
         )}
       </AnimatePresence>
-
-      {/* AlbertAI — coming soon. Portaled to <body> so its `fixed` overlay is
-          relative to the viewport, not the header (whose backdrop-blur +
-          transform create a containing block that trapped and clipped it). */}
-      {mounted && createPortal(
-        <AnimatePresence>
-          {albertOpen && (
-          <motion.div
-            key="albert-overlay"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: 0.2 }}
-            className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm"
-            onClick={() => setAlbertOpen(false)}
-          >
-            <motion.div
-              key="albert-modal"
-              initial={{ opacity: 0, scale: 0.96, y: 16 }}
-              animate={{ opacity: 1, scale: 1, y: 0 }}
-              exit={{ opacity: 0, scale: 0.96, y: 16 }}
-              transition={{ duration: 0.25, ease: "easeOut" }}
-              ref={albertDialogRef}
-              role="dialog"
-              aria-modal="true"
-              aria-labelledby={albertTitleId}
-              tabIndex={-1}
-              className="relative w-full max-w-md max-h-[85vh] overflow-y-auto overscroll-contain bg-white rounded-2xl shadow-2xl p-8 text-center focus:outline-none"
-              onClick={(e) => e.stopPropagation()}
-            >
-              <button
-                onClick={() => setAlbertOpen(false)}
-                className="absolute top-5 right-5 text-gray-500 hover:text-gray-900 transition-colors rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gray-900"
-                aria-label={closeLabel}
-              >
-                <X size={20} />
-              </button>
-              <span className="inline-block text-xs font-semibold tracking-widest uppercase text-[#7A5C00] bg-[#7A5C00]/10 rounded-full px-3 py-1 mb-5">
-                {ai.badge}
-              </span>
-              <h3 id={albertTitleId} className="text-3xl font-bold text-gray-900 mb-3">{ai.title}</h3>
-              <p className="text-gray-700 leading-relaxed mb-3">{ai.desc}</p>
-              <p className="text-sm text-gray-500 mb-7">{ai.desc2}</p>
-              <button
-                onClick={() => setAlbertOpen(false)}
-                className="w-full py-3 rounded-full bg-gray-900 text-white text-sm font-semibold hover:bg-gray-700 transition-colors"
-              >
-                {ai.close}
-              </button>
-            </motion.div>
-          </motion.div>
-          )}
-        </AnimatePresence>,
-        document.body
-      )}
     </header>
   );
 }
