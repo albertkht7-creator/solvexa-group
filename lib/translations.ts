@@ -8,9 +8,25 @@ export const t = {
       blog: "Blog",
       contact: "Kontakt",
       cta: "Umów bezpłatną konsultację",
-      new: "Nowe",
+      soon: "Wkrótce",
       skip: "Przejdź do treści",
       menuLabel: "Menu",
+    },
+    soonModal: {
+      badge: "Wkrótce",
+      whatLabel: "Co to jest",
+      willLabel: "Co to będzie",
+      ask: "Masz pytanie albo chcesz dostać to wcześniej? Napisz.",
+      cta: "Wyślij zapytanie",
+      topic: "Zapytanie o",
+      albertai: {
+        what: "AI-owy coach sprzedaży B2B. Pytasz zwykłym językiem i dostajesz konkretną odpowiedź opartą na praktyce sprzedażowej, nie na ogólnikach z internetu.",
+        will: "Pomoc przed rozmową i po niej dla handlowców i całych zespołów: cold calle, obiekcje, ceny, domykanie i follow-up. Z gotowymi sformułowaniami do użycia od razu.",
+      },
+      wisehunt: {
+        what: "Narzędzie do szukania polskich firm jako klientów: firma z kontaktem i powodem do rozmowy w jednym miejscu.",
+        will: "Jedno kliknięcie zamiast kilkunastu minut szukania: kontakt, social media, osoba decyzyjna, czym firma się zajmuje i gotowe pierwsze zdanie rozmowy.",
+      },
     },
     hero: {
       label: "Szkolenia sprzedażowe",
@@ -330,9 +346,25 @@ export const t = {
       blog: "Blog",
       contact: "Contact",
       cta: "Book a free consultation",
-      new: "New",
+      soon: "Soon",
       skip: "Skip to content",
       menuLabel: "Menu",
+    },
+    soonModal: {
+      badge: "Coming soon",
+      whatLabel: "What it is",
+      willLabel: "What it will do",
+      ask: "Have a question or want early access? Get in touch.",
+      cta: "Send an enquiry",
+      topic: "Enquiry about",
+      albertai: {
+        what: "An AI sales coach for B2B. Ask in plain language and get a concrete answer grounded in real sales practice, not generic internet advice.",
+        will: "Help before and after the call for sales reps and whole teams: cold calls, objections, pricing, closing and follow-up, with wording you can use right away.",
+      },
+      wisehunt: {
+        what: "A tool for finding Polish companies as customers: a company, its contact details and a reason to call, in one place.",
+        will: "One click instead of many minutes of searching: contact details, social media, the decision maker, what the company does and a ready opening line.",
+      },
     },
     hero: {
       label: "Sales Training",

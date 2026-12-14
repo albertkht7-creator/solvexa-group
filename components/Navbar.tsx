@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useCallback, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
@@ -8,17 +8,21 @@ import { useContactModal } from "@/lib/contact-modal-context";
 import { useLang } from "@/lib/language-context";
 import { t } from "@/lib/translations";
 import { lp } from "@/lib/routes";
+import { SoonModal, type SoonProduct } from "@/components/ui/soon-modal";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const { openModal } = useContactModal();
   const { lang, setLang } = useLang();
   const tr = t[lang].nav;
+  const [soon, setSoon] = useState<SoonProduct | null>(null);
+  const closeSoon = useCallback(() => setSoon(null), []);
+  const openSoon = (product: SoonProduct) => { setIsOpen(false); setSoon(product); };
 
   const links = [
     { label: tr.about,    href: lp(lang, "/#o-mnie") },
-    { label: "AlbertAI", href: "https://albert-ai-pi.vercel.app", external: true },
-    { label: "WiseHunt", href: "https://wisehunt.vercel.app", external: true },
+    { label: "AlbertAI", href: "#", soon: "albertai" as const },
+    { label: "WiseHunt", href: "#", soon: "wisehunt" as const },
     { label: tr.speaking, href: lp(lang, "/#wystapienia") },
     { label: tr.services, href: lp(lang, "/#uslugi") },
     { label: tr.courses,  href: lp(lang, "/#kursy") },
@@ -52,21 +56,20 @@ export default function Navbar() {
 
         <nav className="hidden min-[1280px]:flex items-center gap-6">
           {links.map((l) =>
-            l.external ? (
-              <a
+            l.soon ? (
+              <button
                 key={l.label}
-                href={l.href}
-                target="_blank"
-                rel="noopener"
+                type="button"
+                onClick={() => openSoon(l.soon)}
+                aria-haspopup="dialog"
                 translate="no"
-                className="text-sm text-gray-700 hover:text-gray-900 transition-colors inline-flex items-center gap-1.5 whitespace-nowrap"
+                className="text-sm text-gray-700 hover:text-gray-900 transition-colors cursor-pointer inline-flex items-center gap-1.5 whitespace-nowrap"
               >
                 {l.label}
-                <span translate="yes" className="inline-flex items-center gap-1 text-[9px] font-semibold uppercase tracking-wide text-emerald-800 bg-emerald-100 ring-1 ring-emerald-600/20 rounded-full px-1.5 py-0.5">
-                  <span aria-hidden="true" className="size-1 rounded-full bg-emerald-600" />
-                  {tr.new}
+                <span translate="yes" className="text-[9px] font-semibold uppercase tracking-wide text-[#7A5C00] bg-[#7A5C00]/10 rounded-full px-1.5 py-0.5">
+                  {tr.soon}
                 </span>
-              </a>
+              </button>
             ) : (
               <Link
                 key={l.label}
@@ -121,22 +124,20 @@ export default function Navbar() {
           >
             <div className="flex flex-col gap-4 pt-4 pb-2">
               {links.map((l) =>
-                l.external ? (
-                  <a
+                l.soon ? (
+                  <button
                     key={l.label}
-                    href={l.href}
-                    target="_blank"
-                    rel="noopener"
+                    type="button"
+                    onClick={() => openSoon(l.soon)}
+                    aria-haspopup="dialog"
                     translate="no"
-                    onClick={() => setIsOpen(false)}
-                    className="text-gray-700 hover:text-gray-900 transition-colors text-center inline-flex items-center justify-center gap-1.5"
+                    className="text-gray-700 hover:text-gray-900 transition-colors text-center cursor-pointer inline-flex items-center justify-center gap-1.5"
                   >
                     {l.label}
-                    <span translate="yes" className="inline-flex items-center gap-1 text-[9px] font-semibold uppercase tracking-wide text-emerald-800 bg-emerald-100 ring-1 ring-emerald-600/20 rounded-full px-1.5 py-0.5">
-                      <span aria-hidden="true" className="size-1 rounded-full bg-emerald-600" />
-                      {tr.new}
+                    <span translate="yes" className="text-[9px] font-semibold uppercase tracking-wide text-[#7A5C00] bg-[#7A5C00]/10 rounded-full px-1.5 py-0.5">
+                      {tr.soon}
                     </span>
-                  </a>
+                  </button>
                 ) : (
                   <Link
                     key={l.label}
@@ -160,6 +161,7 @@ export default function Navbar() {
           </motion.div>
         )}
       </AnimatePresence>
+      <SoonModal product={soon} onClose={closeSoon} />
     </header>
   );
 }
