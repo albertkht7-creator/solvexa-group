@@ -21,7 +21,7 @@ function Polish() {
   return (
     <>
       <h1>Polityka prywatności</h1>
-      <p>Obowiązuje od 1 grudnia 2026 r. Dotyczy strony www.solvexagroup.co oraz kontaktu z Solvexa Group.</p>
+      <p>Obowiązuje od 19 grudnia 2026 r. Dotyczy strony www.solvexagroup.co oraz kontaktu z Solvexa Group.</p>
 
       <h2>1. Administrator danych</h2>
       <p>Administratorem Twoich danych osobowych jest Solvexa Group Albert Kohut - jednoosobowa działalność gospodarcza Alberta Kohuta, NIP 5482489998, REGON 243178528, adres do korespondencji: Istebna 777, 43-470 Istebna. W sprawach dotyczących danych osobowych napisz na {email}.</p>
@@ -29,6 +29,7 @@ function Polish() {
       <h2>2. Jakie dane przetwarzamy</h2>
       <ul>
         <li>dane z formularza kontaktowego (rozmowa, konsultacja, zapytanie, lista oczekujących na kurs): imię i nazwisko, numer telefonu, nazwa firmy, adres e-mail, wybrany język, treść wiadomości,</li>
+        <li>dane z rezerwacji spotkania online: imię i nazwisko, adres e-mail, wybrany termin i informacje wpisane w formularzu rezerwacji, a przy płatnym spotkaniu także dane o płatności (pełnych danych karty nie otrzymujemy),</li>
         <li>dane z korespondencji, jeśli piszesz lub dzwonisz do nas bezpośrednio (np. e-mailem, telefonicznie lub przez LinkedIn),</li>
         <li>dane potrzebne do zawarcia i rozliczenia umowy, w tym dane do faktury, jeśli zostajesz naszym klientem,</li>
         <li>dane techniczne zapisywane automatycznie przez serwer podczas odwiedzin strony: adres IP, rodzaj przeglądarki i urządzenia, data i godzina, odwiedzany adres.</li>
@@ -51,6 +52,8 @@ function Polish() {
       <ul>
         <li>Vercel Inc. - hosting strony,</li>
         <li>Formspree, Inc. - obsługa i przekazywanie zgłoszeń z formularza kontaktowego,</li>
+        <li>Cal.com, Inc. - rezerwacja terminów spotkań,</li>
+        <li>Stripe - obsługa płatności online,</li>
         <li>Google - poczta e-mail (Google Workspace) oraz spotkania online (Google Meet),</li>
         <li>podmioty świadczące dla nas usługi księgowe i prawne - w niezbędnym zakresie,</li>
         <li>organy publiczne - tylko wtedy, gdy wymagają tego przepisy.</li>
@@ -58,7 +61,7 @@ function Polish() {
       <p>Nie sprzedajemy Twoich danych.</p>
 
       <h2>6. Przekazywanie danych poza Europejski Obszar Gospodarczy</h2>
-      <p>Część dostawców (m.in. Vercel, Formspree i Google) może przetwarzać dane poza EOG, w szczególności w Stanach Zjednoczonych. Odbywa się to na podstawie mechanizmów przewidzianych w RODO, takich jak decyzja stwierdzająca odpowiedni stopień ochrony (EU-US Data Privacy Framework) lub standardowe klauzule umowne. Informacje o zabezpieczeniach otrzymasz, pisząc na podany wyżej adres.</p>
+      <p>Część dostawców (m.in. Vercel, Formspree, Cal.com, Stripe i Google) może przetwarzać dane poza EOG, w szczególności w Stanach Zjednoczonych. Odbywa się to na podstawie mechanizmów przewidzianych w RODO, takich jak decyzja stwierdzająca odpowiedni stopień ochrony (EU-US Data Privacy Framework) lub standardowe klauzule umowne. Informacje o zabezpieczeniach otrzymasz, pisząc na podany wyżej adres.</p>
 
       <h2>7. Jak długo przechowujemy dane</h2>
       <ul>
@@ -94,7 +97,7 @@ function English() {
   return (
     <>
       <h1>Privacy policy</h1>
-      <p>Effective from 1 December 2026. It covers the website www.solvexagroup.co and contact with Solvexa Group.</p>
+      <p>Effective from 19 December 2026. It covers the website www.solvexagroup.co and contact with Solvexa Group.</p>
 
       <h2>1. Data controller</h2>
       <p>The controller of your personal data is Solvexa Group Albert Kohut - a sole proprietorship of Albert Kohut, NIP (tax ID) 5482489998, REGON 243178528, correspondence address: Istebna 777, 43-470 Istebna, Poland. For any matter concerning personal data, write to {email}.</p>
@@ -102,6 +105,7 @@ function English() {
       <h2>2. What data we process</h2>
       <ul>
         <li>contact form data (call, consultation, enquiry, course waitlist): full name, phone number, company name, email address, chosen language, message,</li>
+        <li>online meeting booking data: full name, email address, chosen time and anything you enter in the booking form, and for a paid meeting also payment details (we do not receive your full card data),</li>
         <li>correspondence data, if you write to or call us directly (e.g. by email, phone or LinkedIn),</li>
         <li>data needed to enter into and bill a contract, including invoice details, if you become our client,</li>
         <li>technical data recorded automatically by the server when you visit the site: IP address, browser and device type, date and time, page address.</li>
@@ -124,6 +128,8 @@ function English() {
       <ul>
         <li>Vercel Inc. - website hosting,</li>
         <li>Formspree, Inc. - handling and forwarding contact form submissions,</li>
+        <li>Cal.com, Inc. - meeting bookings,</li>
+        <li>Stripe - online payments,</li>
         <li>Google - email (Google Workspace) and online meetings (Google Meet),</li>
         <li>accounting and legal service providers - to the extent necessary,</li>
         <li>public authorities - only where the law requires it.</li>
@@ -131,7 +137,7 @@ function English() {
       <p>We do not sell your data.</p>
 
       <h2>6. Transfers outside the European Economic Area</h2>
-      <p>Some providers (including Vercel, Formspree and Google) may process data outside the EEA, in particular in the United States. Such transfers rely on mechanisms provided for in the GDPR, such as an adequacy decision (EU-US Data Privacy Framework) or standard contractual clauses. Write to the address above for information about these safeguards.</p>
+      <p>Some providers (including Vercel, Formspree, Cal.com, Stripe and Google) may process data outside the EEA, in particular in the United States. Such transfers rely on mechanisms provided for in the GDPR, such as an adequacy decision (EU-US Data Privacy Framework) or standard contractual clauses. Write to the address above for information about these safeguards.</p>
 
       <h2>7. How long we keep data</h2>
       <ul>
