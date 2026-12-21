@@ -27,6 +27,7 @@ export default function Navbar() {
     { label: tr.services, href: lp(lang, "/#uslugi") },
     { label: tr.courses,  href: lp(lang, "/#kursy") },
     { label: tr.blog,     href: lp(lang, "/blog") },
+    { label: tr.booking,  href: lp(lang, "/rezerwacja") },
     { label: tr.contact,  href: lp(lang, "/#kontakt") },
   ];
 
@@ -54,7 +55,7 @@ export default function Navbar() {
           </div>
         </Link>
 
-        <nav className="hidden min-[1280px]:flex items-center gap-6">
+        <nav className="hidden min-[1280px]:flex items-center gap-4">
           {links.map((l) =>
             l.soon ? (
               <button
