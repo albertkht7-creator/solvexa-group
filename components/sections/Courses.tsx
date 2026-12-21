@@ -1,5 +1,5 @@
 "use client";
-import { useRef, useState, useEffect } from "react";
+import { useRef, useState } from "react";
 import { motion, useInView } from "framer-motion";
 import { ChevronDown } from "lucide-react";
 import { courses, bundles } from "@/lib/courses";
@@ -22,7 +22,11 @@ export default function Courses() {
   const [openSlug, setOpenSlug] = useState<string | null>(null);
   const { openModal } = useContactModal();
   const { lang } = useLang();
-  useEffect(() => { setOpenSlug(null); }, [lang]);
+  const [prevLang, setPrevLang] = useState(lang);
+  if (prevLang !== lang) {
+    setPrevLang(lang);
+    setOpenSlug(null);
+  }
   const tr = t[lang].courses;
   const courseList = lang === "EN" && "items" in t.EN.courses && t.EN.courses.items
     ? t.EN.courses.items
@@ -37,7 +41,7 @@ export default function Courses() {
     "cold-calling": lang === "PL" ? "handlowca lub całego zespołu" : "individual reps or full teams",
     "prospecting": lang === "PL" ? "handlowca lub całego zespołu" : "individual reps or full teams",
     "pierwsze-spotkanie": lang === "PL" ? "handlowca lub całego zespołu" : "individual reps or full teams",
-    "praca-w-sprzedazy": lang === "PL" ? "handlowca lub całego zespołu" : "individual reps or full teams",
+    "praca-w-sprzedazy": lang === "PL" ? "osób szukających pracy w sprzedaży" : "people looking for a sales job",
     "zmien-swoje-zycie-zawodowe": lang === "PL" ? "osób zmieniających karierę" : "career changers",
   };
 
@@ -83,7 +87,7 @@ export default function Courses() {
             <div className="relative z-10 flex flex-col md:flex-row md:items-center gap-6 md:gap-10">
               <div className="flex-1">
                 <span className="inline-block text-xs font-semibold tracking-widest bg-orange-500 text-white uppercase px-3 py-1 rounded-full mb-3">
-                  {bundle.tag}- {lang === "EN" ? "Sale" : "Promocja"}
+                  {bundle.tag}
                 </span>
                 <h3 className="text-2xl md:text-3xl font-bold mb-2">{bundle.title}</h3>
                 <p className="text-gray-300 text-sm leading-relaxed mb-4">{bundle.description}</p>

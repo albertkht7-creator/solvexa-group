@@ -92,8 +92,8 @@ export default function Contact() {
           <div className="space-y-1">
             <p className="text-sm text-gray-600">
               {lang === "PL"
-                ? "30 minut, online (Google Meet), bez zobowiązań."
-                : "30 minutes, online (Google Meet), no commitment."}
+                ? "15 minut, online (Google Meet), bez zobowiązań."
+                : "15 minutes, online (Google Meet), no commitment."}
             </p>
           </div>
         </motion.div>

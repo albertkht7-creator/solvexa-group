@@ -215,8 +215,8 @@ export default function ServicePage({ data: d }: { data: ServicePageData }) {
           <h2 className="text-3xl font-bold text-white mb-4">{en ? "Let's talk about your situation" : "Porozmawiajmy o Twojej sytuacji"}</h2>
           <p className="text-white/50 mb-8">
             {en
-              ? "30 minutes online, no commitment. Together we will assess whether and how I can help."
-              : "30 minut online, bez zobowiązań. Wspólnie ocenimy, czy i jak mogę pomóc."}
+              ? "15 minutes online, no commitment. Together we will assess whether and how I can help."
+              : "15 minut online, bez zobowiązań. Wspólnie ocenimy, czy i jak mogę pomóc."}
           </p>
           <BookCallButton
             topic={d.ctaTopic}

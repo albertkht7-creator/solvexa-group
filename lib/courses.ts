@@ -142,7 +142,7 @@ export const courses: Course[] = [
     forWhom: [
       {
         title: "Handlowcy B2B",
-        description: "Chcesz przestać zgadywać czego klient potrzebuje.",
+        description: "Chcesz przestać zgadywać, czego klient potrzebuje.",
       },
       {
         title: "Account Executive",
@@ -194,7 +194,7 @@ export const courses: Course[] = [
       },
       {
         title: "Doświadczeni szukający zmiany",
-        description: "Masz wyniki ale chcesz lepszego pracodawcy.",
+        description: "Masz wyniki, ale chcesz lepszego pracodawcy.",
       },
       {
         title: "Osoby z innych branż",
@@ -247,7 +247,7 @@ export const courses: Course[] = [
     forWhom: [
       {
         title: "Osoby utknięte w miejscu",
-        description: "Wiesz, że chcesz czegoś innego, ale nie wiesz od czego zacząć.",
+        description: "Wiesz, że chcesz czegoś innego, ale nie wiesz, od czego zacząć.",
       },
       {
         title: "Pracownicy z innych branż",

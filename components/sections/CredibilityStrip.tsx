@@ -16,7 +16,7 @@ export default function CredibilityStrip() {
     { label: "500+", sub: lang === "PL" ? "przeszkolonych handlowców" : "sales reps trained" },
     { label: "10+", sub: lang === "PL" ? "lat szkoleń B2B" : "years of B2B training" },
     { label: "500+", sub: lang === "PL" ? "rozmów rekrutacyjnych" : "recruitment interviews" },
-    { label: "5", sub: lang === "PL" ? "kursów online" : "online courses" },
+    { label: "5", sub: lang === "PL" ? "kursów w przygotowaniu" : "courses in preparation" },
   ];
 
   const items: React.ReactNode[] = [];

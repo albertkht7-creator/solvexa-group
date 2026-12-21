@@ -43,6 +43,7 @@ const staticPaths: Record<string, string> = {
   "/mentoring-sprzedazowy": "/en/sales-mentoring",
   "/polityka-prywatnosci": "/en/privacy-policy",
   "/rezerwacja": "/en/booking",
+  "/regulamin": "/en/terms",
 };
 
 const invert = (m: Record<string, string>) =>

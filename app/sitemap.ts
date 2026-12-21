@@ -53,6 +53,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...courses.flatMap((c) => bilingual(`/kursy/${c.slug}`, 0.8, "monthly", now)),
     ...bilingual("/blog", 0.6, "weekly", now),
     ...bilingual("/rezerwacja", 0.7, "monthly", now),
+    ...bilingual("/regulamin", 0.2, "yearly", now),
     ...bilingual("/polityka-prywatnosci", 0.2, "yearly", now),
     ...posts,
   ];

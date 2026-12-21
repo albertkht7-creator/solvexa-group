@@ -33,12 +33,12 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed top-4 left-1/2 -translate-x-1/2 z-50 transition-[border-radius] duration-300 w-[calc(100%-2rem)] max-w-7xl ${
+      className={`fixed top-4 left-1/2 -translate-x-1/2 z-50 transition-[border-radius] duration-300 w-[calc(100%-2rem)] max-w-7xl min-[1440px]:max-w-[1384px] ${
         isOpen ? "rounded-2xl" : "rounded-full"
       } border border-gray-200 bg-white/80 backdrop-blur-md px-6 py-1.5`}
     >
       <div className="flex items-center justify-between gap-6">
-        <Link href={lp(lang, "/")} onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}>
+        <Link href={lp(lang, "/")} aria-label="Solvexa Group" className="shrink-0" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}>
           <div className="flex items-center gap-3 flex-shrink-0 cursor-pointer">
             <div className="overflow-hidden rounded-xl transition-transform duration-300 hover:scale-[2] origin-bottom">
               <Image
@@ -49,7 +49,7 @@ export default function Navbar() {
                 priority
               />
             </div>
-            <span translate="no" className="font-bold text-sm tracking-widest uppercase text-gray-900 whitespace-nowrap">
+            <span translate="no" className="font-bold text-sm tracking-widest uppercase text-gray-900 whitespace-nowrap min-[1280px]:max-[1439px]:hidden">
               Solvexa Group
             </span>
           </div>

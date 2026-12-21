@@ -47,9 +47,7 @@ export default function Speaking() {
 
   const totalGroups = Math.ceil(IMAGES.length / slidesPerView);
 
-  useEffect(() => {
-    setActiveIndex((prev) => Math.min(prev, totalGroups - 1));
-  }, [totalGroups]);
+  if (activeIndex > totalGroups - 1) setActiveIndex(totalGroups - 1);
 
   const goNext = useCallback(() => {
     setActiveIndex((prev) => (prev >= totalGroups - 1 ? 0 : prev + 1));

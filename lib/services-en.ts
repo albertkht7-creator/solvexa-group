@@ -2,7 +2,7 @@ import type { ServicePageData } from "@/lib/services";
 
 const consultFaq = {
   q: "Is the first consultation really free?",
-  a: "Yes. 30 minutes, no cost, no obligation. Together we assess whether and how I can help. If I'm not the right fit, I'll tell you straight.",
+  a: "Yes. 15 minutes, no cost, no obligation. Together we assess whether and how I can help. If I'm not the right fit, I'll tell you straight.",
 };
 
 export const recruitmentPageEn: ServicePageData = {

@@ -28,7 +28,7 @@ export interface ServicePageData {
 
 const consultFaq = {
   q: "Czy pierwsza konsultacja jest naprawdę bezpłatna?",
-  a: "Tak. 30 minut, zero kosztów, zero zobowiązań. Wspólnie oceniamy czy i jak mogę pomóc. Jeśli nie pasuję, powiem Ci wprost.",
+  a: "Tak. 15 minut, zero kosztów, zero zobowiązań. Wspólnie oceniamy czy i jak mogę pomóc. Jeśli nie pasuję, powiem Ci wprost.",
 };
 
 export const recruitmentPage: ServicePageData = {
@@ -235,7 +235,7 @@ export const trainingPage: ServicePageData = {
     },
     {
       q: "Czy szkolenia są online, czy stacjonarne?",
-      a: "Szkolenia zamknięte dla firm mogą odbywać się stacjonarnie lub zdalnie, do ustalenia indywidualnie. Dostępne są też kursy online, które przerabiasz we własnym tempie.",
+      a: "Szkolenia zamknięte dla firm mogą odbywać się stacjonarnie lub zdalnie, do ustalenia indywidualnie. Przygotowuję też kursy online do przerabiania we własnym tempie (lista oczekujących).",
     },
     {
       q: "Czy oferujesz szkolenia dla całego zespołu sprzedażowego?",

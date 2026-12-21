@@ -21,7 +21,7 @@ function Polish() {
   return (
     <>
       <h1>Polityka prywatności</h1>
-      <p>Obowiązuje od 19 grudnia 2026 r. Dotyczy strony www.solvexagroup.co oraz kontaktu z Solvexa Group.</p>
+      <p>Obowiązuje od 21 grudnia 2026 r. Dotyczy strony www.solvexagroup.co oraz kontaktu z Solvexa Group.</p>
 
       <h2>1. Administrator danych</h2>
       <p>Administratorem Twoich danych osobowych jest Solvexa Group Albert Kohut - jednoosobowa działalność gospodarcza Alberta Kohuta, NIP 5482489998, REGON 243178528, adres do korespondencji: Istebna 777, 43-470 Istebna. W sprawach dotyczących danych osobowych napisz na {email}.</p>
@@ -29,7 +29,7 @@ function Polish() {
       <h2>2. Jakie dane przetwarzamy</h2>
       <ul>
         <li>dane z formularza kontaktowego (rozmowa, konsultacja, zapytanie, lista oczekujących na kurs): imię i nazwisko, numer telefonu, nazwa firmy, adres e-mail, wybrany język, treść wiadomości,</li>
-        <li>dane z rezerwacji spotkania online: imię i nazwisko, adres e-mail, wybrany termin i informacje wpisane w formularzu rezerwacji, a przy płatnym spotkaniu także dane o płatności (pełnych danych karty nie otrzymujemy),</li>
+        <li>dane z rezerwacji spotkania online: imię i nazwisko, adres e-mail, wybrany termin i informacje wpisane w formularzu rezerwacji, a przy płatnym spotkaniu także nazwa firmy, NIP i dane o płatności (pełnych danych karty nie otrzymujemy),</li>
         <li>dane z korespondencji, jeśli piszesz lub dzwonisz do nas bezpośrednio (np. e-mailem, telefonicznie lub przez LinkedIn),</li>
         <li>dane potrzebne do zawarcia i rozliczenia umowy, w tym dane do faktury, jeśli zostajesz naszym klientem,</li>
         <li>dane techniczne zapisywane automatycznie przez serwer podczas odwiedzin strony: adres IP, rodzaj przeglądarki i urządzenia, data i godzina, odwiedzany adres.</li>
@@ -97,7 +97,7 @@ function English() {
   return (
     <>
       <h1>Privacy policy</h1>
-      <p>Effective from 19 December 2026. It covers the website www.solvexagroup.co and contact with Solvexa Group.</p>
+      <p>Effective from 21 December 2026. It covers the website www.solvexagroup.co and contact with Solvexa Group.</p>
 
       <h2>1. Data controller</h2>
       <p>The controller of your personal data is Solvexa Group Albert Kohut - a sole proprietorship of Albert Kohut, NIP (tax ID) 5482489998, REGON 243178528, correspondence address: Istebna 777, 43-470 Istebna, Poland. For any matter concerning personal data, write to {email}.</p>
@@ -105,7 +105,7 @@ function English() {
       <h2>2. What data we process</h2>
       <ul>
         <li>contact form data (call, consultation, enquiry, course waitlist): full name, phone number, company name, email address, chosen language, message,</li>
-        <li>online meeting booking data: full name, email address, chosen time and anything you enter in the booking form, and for a paid meeting also payment details (we do not receive your full card data),</li>
+        <li>online meeting booking data: full name, email address, chosen time and anything you enter in the booking form, and for a paid meeting also your company name, tax ID and payment details (we do not receive your full card data),</li>
         <li>correspondence data, if you write to or call us directly (e.g. by email, phone or LinkedIn),</li>
         <li>data needed to enter into and bill a contract, including invoice details, if you become our client,</li>
         <li>technical data recorded automatically by the server when you visit the site: IP address, browser and device type, date and time, page address.</li>

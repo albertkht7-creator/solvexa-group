@@ -30,9 +30,7 @@ export default function Testimonials() {
 
   const totalGroups = Math.ceil(tr.items.length / slidesPerView);
 
-  useEffect(() => {
-    setCurrentGroup((prev) => Math.min(prev, totalGroups - 1));
-  }, [slidesPerView, totalGroups]);
+  if (currentGroup > totalGroups - 1) setCurrentGroup(totalGroups - 1);
 
   useEffect(() => {
     if (!autoRotate) return;

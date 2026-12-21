@@ -1,3 +1,4 @@
+import { OG_IMAGES } from "@/lib/seo";
 import type { Metadata, Viewport } from "next";
 import "../globals.css";
 import RootDocument from "@/components/RootDocument";
@@ -22,6 +23,7 @@ export const metadata: Metadata = {
     locale: "pl_PL",
     url: "https://www.solvexagroup.co",
     siteName: "Solvexa Group",
+    images: OG_IMAGES,
   },
 };
 

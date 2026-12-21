@@ -14,7 +14,11 @@
 - AI w sprzedaży - praktyczne wdrożenia: /#uslugi
 - Szkolenia dla founderów (fundraising, pitch, pierwsi klienci): /#uslugi
 
-## Kursy online
+## Rezerwacja spotkań
+- Bezpłatna rozmowa wstępna 15 min oraz płatne konsultacje 30 i 60 min: /rezerwacja
+- Regulamin płatnych konsultacji: /regulamin
+
+## Kursy online (w przygotowaniu, lista oczekujących)
 - Cold Calling: /kursy/cold-calling
 - Prospecting: /kursy/prospecting
 - Pierwsze spotkanie / badanie potrzeb: /kursy/pierwsze-spotkanie

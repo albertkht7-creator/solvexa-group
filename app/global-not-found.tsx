@@ -15,6 +15,7 @@ export default function GlobalNotFound() {
           <h1 className="text-5xl font-bold text-white">404</h1>
           <p className="text-white/60">Nie znaleziono strony. / Page not found.</p>
           <div className="flex gap-6 text-sm">
+            {/* eslint-disable-next-line @next/next/no-html-link-for-pages -- full reload is fine on the 404 page */}
             <a href="/" className="text-white underline underline-offset-4">Strona główna</a>
             <a href="/en" className="text-white underline underline-offset-4">Home (EN)</a>
           </div>

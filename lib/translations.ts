@@ -154,7 +154,7 @@ export const t = {
         },
         {
           q: "Czy pierwsza konsultacja jest naprawdę bezpłatna?",
-          a: "Tak. 30 minut, zero kosztów, zero zobowiązań. Wspólnie oceniamy czy i jak mogę pomóc. Jeśli nie pasuję, powiem Ci wprost.",
+          a: "Tak. 15 minut, zero kosztów, zero zobowiązań. Wspólnie oceniamy czy i jak mogę pomóc. Jeśli nie pasuję, powiem Ci wprost.",
         },
         {
           q: "Jak szybko zobaczę pierwsze efekty?",
@@ -162,7 +162,7 @@ export const t = {
         },
         {
           q: "Czy szkolenia są online, czy stacjonarne?",
-          a: "Kursy online są dostępne 24/7 z każdego urządzenia. Szkolenia zamknięte dla firm mogą odbywać się stacjonarnie lub zdalnie - do ustalenia indywidualnie.",
+          a: "Kursy online są w przygotowaniu i po uruchomieniu będą dostępne 24/7 z każdego urządzenia. Szkolenia zamknięte dla firm mogą odbywać się stacjonarnie lub zdalnie - do ustalenia indywidualnie.",
         },
         {
           q: "Czy oferujesz szkolenia dla całego zespołu sprzedażowego?",
@@ -174,11 +174,11 @@ export const t = {
         },
         {
           q: "Skąd wiem, że to działa? Masz wyniki?",
-          a: "Na co dzień pracuję jako Menedżer sprzedaży w Revolut Biznes, a wcześniej pracowałem na stanowisku Account Executive, gdzie byłem Top Performerem przez ostatnie 3 lata. To, czego uczę, stosuję sam - na żywym rynku. Wyniki moich klientów znajdziesz w sekcji opinii.",
+          a: "Na co dzień pracuję jako Menedżer sprzedaży w Revolut Biznes, a wcześniej pracowałem na stanowisku Account Executive, gdzie byłem Top Performerem przez ostatnie 3 lata. To, czego uczę, stosuję sam - na żywym rynku.",
         },
         {
-          q: "Jak długo mam dostęp do kursu i w jakiej jakości jest wideo?",
-          a: "Dostęp do każdego kursu masz na 3 miesiące od momentu zakupu. Wszystkie materiały wideo są w jakości 4K.",
+          q: "Kiedy ruszą kursy i jak długo będzie do nich dostęp?",
+          a: "Kursy są w przygotowaniu - możesz zapisać się na listę oczekujących. Po uruchomieniu dostęp do każdego kursu będzie trwał 3 miesiące od momentu zakupu.",
         },
       ],
     },
@@ -194,7 +194,7 @@ export const t = {
     },
     modal: {
       heading: "Umów bezpłatną konsultację",
-      sub: "Odpiszemy w ciągu 24 godzin.",
+      sub: "Odpiszę w ciągu 24 godzin.",
       waitlistBadge: "Wkrótce",
       waitlistHeading: "Zapisz się na listę oczekujących",
       waitlistSub: "Ten kurs dopiero powstaje - nie jest jeszcze dostępny. Zostaw zgłoszenie, a zapiszemy Cię na listę oczekujących i damy znać, gdy tylko ruszy.",
@@ -228,6 +228,7 @@ export const t = {
       sub: "Albert Kohut - Szkolenia Sprzedażowe",
       copy: "Wszelkie prawa zastrzeżone.",
       privacy: "Polityka prywatności",
+      terms: "Regulamin",
     },
     about: {
       tag: "O mnie",
@@ -325,9 +326,9 @@ export const t = {
     },
     quotePopup: {
       line1: '„Czy pozwoliłbyś, żeby lekarzy uczył ktoś, kto wiedzę o medycynie ma tylko z serialu',
-      highlight: '"Dr House"',
+      highlight: '«Dr House»',
       line1end: '?',
-      line2: 'To dlaczego robisz to samo swojemu zespołowi sprzedaży?"',
+      line2: 'To dlaczego robisz to samo swojemu zespołowi sprzedaży?”',
       name: 'Albert Kohut',
       role: 'Menedżer sprzedaży · Revolut Biznes',
     },
@@ -678,7 +679,7 @@ export const t = {
         },
         {
           q: "Is the first consultation really free?",
-          a: "Yes. 30 minutes, no cost, no commitment. We jointly assess whether and how I can help. If I'm not the right fit, I'll tell you straight.",
+          a: "Yes. 15 minutes, no cost, no commitment. We jointly assess whether and how I can help. If I'm not the right fit, I'll tell you straight.",
         },
         {
           q: "How quickly will I see results?",
@@ -686,7 +687,7 @@ export const t = {
         },
         {
           q: "Are the trainings online or in-person?",
-          a: "Online courses are available 24/7 from any device. Closed corporate workshops can be held in-person or remotely - to be agreed individually.",
+          a: "Online courses are in preparation and will be available 24/7 from any device once launched. Closed corporate workshops can be held in-person or remotely - to be agreed individually.",
         },
         {
           q: "Do you offer training for an entire sales team?",
@@ -698,11 +699,11 @@ export const t = {
         },
         {
           q: "How do I know it works? Do you have results?",
-          a: "I work daily as Sales Leader at Revolut Business, and previously served as Account Executive, where I was a consistent Top Performer for 3 years running. What I teach, I practise myself - in a live market. You'll find my clients' results in the testimonials section.",
+          a: "I work daily as Sales Leader at Revolut Business, and previously served as Account Executive, where I was a consistent Top Performer for 3 years running. What I teach, I practise myself - in a live market.",
         },
         {
-          q: "How long do I have access to the course and what quality is the video?",
-          a: "You get access to each course for 3 months from the moment of purchase. All video materials are in 4K quality.",
+          q: "When do the courses launch and how long will I have access?",
+          a: "The courses are in preparation - you can join the waitlist. Once they launch, access to each course will last 3 months from purchase.",
         },
       ],
     },
@@ -718,7 +719,7 @@ export const t = {
     },
     modal: {
       heading: "Book a free consultation",
-      sub: "We'll get back to you within 24 hours.",
+      sub: "I'll get back to you within 24 hours.",
       waitlistBadge: "Coming soon",
       waitlistHeading: "Join the waitlist",
       waitlistSub: "This course is still in the works - it isn't available yet. Leave your details and we'll add you to the waitlist and let you know the moment it launches.",
@@ -741,7 +742,7 @@ export const t = {
       submitting: "Sending...",
       error: "Something went wrong. Please try again.",
       successTitle: "Thank you!",
-      successBody: "We'll get back to you within 24h.",
+      successBody: "I'll get back to you within 24h.",
       successClose: "Close",
       closeLabel: "Close dialog",
       privacyNotice: "Solvexa Group Albert Kohut is the controller of your data. We will use it to reply to your enquiry. Details:",
@@ -752,6 +753,7 @@ export const t = {
       sub: "Albert Kohut - Sales Training",
       copy: "All rights reserved.",
       privacy: "Privacy policy",
+      terms: "Terms",
     },
     about: {
       tag: "About",

@@ -147,8 +147,8 @@ export default function Hero() {
           </button>
           <p className="mt-3 text-sm text-gray-900">
             {lang === "PL"
-              ? "30 minut, online (Google Meet), bez zobowiązań."
-              : "30 minutes, online (Google Meet), no commitment."}
+              ? "15 minut, online (Google Meet), bez zobowiązań."
+              : "15 minutes, online (Google Meet), no commitment."}
           </p>
         </motion.div>
       </div>

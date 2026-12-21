@@ -24,7 +24,9 @@ const copy = {
       { name: "Konsultacja", time: "30 min", price: "450 zł brutto (zawiera VAT)", desc: "Konsultacja sprzedażowa 1:1 dla firm." },
       { name: "Konsultacja", time: "60 min", price: "750 zł brutto (zawiera VAT)", desc: "Dłuższa konsultacja sprzedażowa 1:1 dla firm." },
     ],
-    note: "Płatne spotkania opłacasz online przy rezerwacji. Przy odwołaniu co najmniej 1 dzień roboczy wcześniej zwracamy pieniądze.",
+    note: "Płatne spotkania opłacasz online przy rezerwacji. Przy odwołaniu co najmniej 1 dzień roboczy wcześniej zwracamy pieniądze. Płatne konsultacje są dla firm; przy rezerwacji podajesz nazwę firmy i NIP.",
+    terms: "Regulamin płatnych konsultacji",
+    loading: "Ładuję kalendarz…",
     privacy: "Szczegóły o danych w",
     privacyLink: "polityce prywatności",
     iframeTitle: "Kalendarz rezerwacji spotkań",
@@ -38,7 +40,9 @@ const copy = {
       { name: "Consultation", time: "30 min", price: "PLN 450 gross (VAT included)", desc: "1:1 sales consultation for businesses." },
       { name: "Consultation", time: "60 min", price: "PLN 750 gross (VAT included)", desc: "A longer 1:1 sales consultation for businesses." },
     ],
-    note: "Paid meetings are paid online when you book. If you cancel at least 1 business day ahead, we refund you.",
+    note: "Paid meetings are paid online when you book. If you cancel at least 1 business day ahead, we refund you. Paid consultations are for businesses; you give your company name and tax ID when booking.",
+    terms: "Terms of paid consultations",
+    loading: "Loading the calendar…",
     privacy: "Details about your data in the",
     privacyLink: "privacy policy",
     iframeTitle: "Meeting booking calendar",
@@ -49,6 +53,7 @@ const copy = {
 export default function BookingPage({ lang }: { lang: Lang }) {
   const c = copy[lang];
   const privacyHref = lang === "EN" ? "/en/privacy-policy" : "/polityka-prywatnosci";
+  const termsHref = lang === "EN" ? "/en/terms" : "/regulamin";
   return (
     <main id="main" className="min-h-screen bg-[#0a0a0a] pt-32 pb-24 px-6">
       <div className="max-w-4xl mx-auto text-gray-200">
@@ -65,14 +70,17 @@ export default function BookingPage({ lang }: { lang: Lang }) {
             </li>
           ))}
         </ul>
-        <p className="text-sm text-gray-400 mb-8">{c.note}</p>
+        <p className="text-sm text-gray-400 mb-8">
+          {c.note} <a className="underline" href={termsHref}>{c.terms}</a>.
+        </p>
 
-        <div className="rounded-xl overflow-hidden border border-white/10 bg-[#111]">
+        <div className="relative rounded-xl overflow-hidden border border-white/10 bg-[#111]">
+          <p className="absolute inset-x-0 top-24 text-center text-sm text-gray-500">{c.loading}</p>
           <iframe
             src={CAL_URL}
             title={c.iframeTitle}
             loading="lazy"
-            className="w-full h-[900px] sm:h-[760px] border-0"
+            className="relative w-full h-[900px] sm:h-[760px] border-0"
           />
         </div>
         <p className="text-sm text-gray-500 mt-4">

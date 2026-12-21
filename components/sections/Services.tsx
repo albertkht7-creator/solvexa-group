@@ -1,5 +1,5 @@
 "use client";
-import { useRef, useState, useEffect } from "react";
+import { useRef, useState } from "react";
 import { motion, useInView } from "framer-motion";
 import { Target, Users, UserCheck, Bot, Rocket, ChevronDown } from "lucide-react";
 import { useContactModal } from "@/lib/contact-modal-context";
@@ -31,7 +31,11 @@ export default function Services() {
   const { openModal } = useContactModal();
   const [openIndex, setOpenIndex] = useState<number | null>(null);
   const { lang } = useLang();
-  useEffect(() => { setOpenIndex(null); }, [lang]);
+  const [prevLang, setPrevLang] = useState(lang);
+  if (prevLang !== lang) {
+    setPrevLang(lang);
+    setOpenIndex(null);
+  }
   const tr = t[lang].services;
   const services = tr.items.map((s, i) => ({ ...s, icon: icons[i] }));
 
