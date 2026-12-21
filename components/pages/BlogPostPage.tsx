@@ -14,7 +14,8 @@ export function blogPostMetadata(lang: Lang, slug: string) {
   return pageMetadata({
     lang,
     plPath: `/blog/${plSlug}`,
-    title: `${post.frontmatter.title} - SOLVEXA GROUP`,
+    // `seoTitle` is the shorter version for search results; the page keeps `title`.
+    title: `${post.frontmatter.seoTitle ?? post.frontmatter.title} - SOLVEXA GROUP`,
     description: post.frontmatter.excerpt ?? "",
     type: "article",
   });
